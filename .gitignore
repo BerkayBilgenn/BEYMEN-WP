@@ -1,0 +1,13 @@
+Node tarafında büyük ve gereksiz dosyalar
+
+node_modules
+npm-debug.log*
+
+WhatsApp botunun oturum dosyaları (Çok ÖNEMLİ: Gizli kalmalı)
+
+.wwebjs_auth
+.wwebjs_cache
+
+API Anahtarları (Kesinlikle GitHub'a YÜKLENMEZ!)
+
+.env
